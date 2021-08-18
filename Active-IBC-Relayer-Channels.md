@@ -2,20 +2,48 @@
 
 ## Cosmos Hub Test Net
 
+```
 token: uphoton
 channel: channel-61
 counter party channel: channel-128
 decimals: 6
+relayer address:
+```
 
 ## Crypto.org Test Net
 
+
+```
+
+```
+
 ## Osmosis Test Net
+
+```
+
+```
 
 ## Sentinel Test Net
 
+```
+
+```
+
+
 ## Persistence Test Net
+
+```
+
+```
 
 ## Regen Test Net
 
+```
+
+```
+
 ## IRIS Test Net
 
+```
+
+```
