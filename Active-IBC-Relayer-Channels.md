@@ -37,8 +37,8 @@ relayer address:
 
 ```
 token: udvpn
-channel: channel-61
-counter party channel: channel-128
+channel: channel-79
+counter party channel: channel-19
 decimals: 6
 relayer address:
 ```
