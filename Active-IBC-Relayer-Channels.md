@@ -4,8 +4,8 @@
 
 ```
 token: uakt
-channel: channel-34
-counter party channel: channel-41
+channel: channel-77
+counter party channel: channel-44
 decimals: 6
 relayer address:
 ```
