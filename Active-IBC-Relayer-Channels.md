@@ -36,7 +36,11 @@ relayer address:
 ## Sentinel Test Net
 
 ```
-
+token: udvpn
+channel: channel-61
+counter party channel: channel-128
+decimals: 6
+relayer address:
 ```
 
 
