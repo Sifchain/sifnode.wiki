@@ -1,5 +1,15 @@
 # Sifchain Devnet
 
+## Akash Test Net
+
+```
+token: uakt
+channel: channel-34
+counter party channel: channel-128
+decimals: 6
+relayer address:
+```
+
 ## Cosmos Hub Test Net
 
 ```
