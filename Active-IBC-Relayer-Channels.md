@@ -45,5 +45,9 @@ relayer address:
 ## IRIS Test Net
 
 ```
-
+token: unyan
+channel: channel-42
+counter party channel: channel-13
+decimals: 6
+relayer address:
 ```
