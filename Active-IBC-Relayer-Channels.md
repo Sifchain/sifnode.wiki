@@ -65,3 +65,15 @@ counter party channel: channel-13
 decimals: 6
 relayer address:
 ```
+
+# Sifchain IBC TestNet
+
+## Cosmos Hub
+
+```
+token: uphoton
+channel: channel-9
+counter party channel: channel-0
+decimals: 6
+relayer address:
+```
