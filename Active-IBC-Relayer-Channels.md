@@ -1,11 +1,45 @@
+# Sifchain BetaNet
+
+## Akash
+
+```
+token: uakt
+channel: channel-0
+counter party channel: channel-192
+decimals: 6
+relayer address:
+```
+
+## Cosmos Hub
+
+```
+token: uatom
+channel: channel-2
+counter party channel: channel-24
+decimals: 6
+relayer address:
+```
+
+
+## Sentinel
+
+```
+token: udvpn
+channel: channel-1
+counter party channel: channel-36
+decimals: 6
+relayer address:
+```
+
+
 # Sifchain Devnet
 
 ## Akash Test Net
 
 ```
 token: uakt
-channel: channel-77
-counter party channel: channel-44
+channel: channel-
+counter party channel: channel-
 decimals: 6
 relayer address:
 ```
@@ -14,8 +48,8 @@ relayer address:
 
 ```
 token: uphoton
-channel: channel-61
-counter party channel: channel-128
+channel: channel-
+counter party channel: channel-
 decimals: 6
 relayer address:
 ```
@@ -37,8 +71,8 @@ relayer address:
 
 ```
 token: udvpn
-channel: channel-79
-counter party channel: channel-19
+channel: channel-
+counter party channel: channel-
 decimals: 6
 relayer address:
 ```
@@ -60,20 +94,9 @@ relayer address:
 
 ```
 token: unyan
-channel: channel-42
-counter party channel: channel-13
+channel: channel-
+counter party channel: channel-
 decimals: 6
 relayer address:
 ```
 
-# Sifchain IBC TestNet
-
-## Cosmos Hub
-
-```
-token: uphoton
-channel: channel-9
-counter party channel: channel-0
-decimals: 6
-relayer address:
-```
